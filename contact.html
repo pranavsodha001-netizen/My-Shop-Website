@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Jay Ambe Dresses in Junagadh. Visit us at MG Road, call +91-96016 80910, or send us a message. Find our location on Google Maps.">
+    <title>Contact Us | Jay Ambe Dresses | Location & Directions Junagadh</title>
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary: #8B4513; --primary-dark: #6B3410; --secondary: #D4A574;
+            --accent: #C41E3A; --text: #333; --text-light: #666;
+            --white: #fff; --light-bg: #FDF8F3; --shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: var(--text); }
+        
+        header { background: var(--white); box-shadow: var(--shadow); position: fixed; width: 100%; top: 0; z-index: 1000; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; }
+        .logo { font-size: 24px; font-weight: 700; color: var(--primary); text-decoration: none; }
+        .logo span { color: var(--accent); }
+        .nav-links { display: flex; list-style: none; gap: 30px; }
+        .nav-links a { text-decoration: none; color: var(--text); font-weight: 500; transition: color 0.3s; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        .mobile-menu { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 10px; }
+        .mobile-menu span { width: 25px; height: 3px; background: var(--primary); }
+        
+        .page-header { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: var(--white); padding: 150px 0 80px; text-align: center; }
+        .page-header h1 { font-size: 42px; margin-bottom: 15px; }
+        
+        .contact-section { padding: 80px 0; }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+        
+        .contact-info h2 { font-size: 28px; color: var(--primary); margin-bottom: 30px; }
+        .info-card { display: flex; gap: 20px; margin-bottom: 30px; padding: 25px; background: var(--light-bg); border-radius: 15px; }
+        .info-icon { width: 60px; height: 60px; background: linear-gradient(135deg, var(--secondary), var(--primary)); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; flex-shrink: 0; }
+        .info-content h3 { color: var(--primary); margin-bottom: 5px; }
+        .info-content p { color: var(--text-light); }
+        .info-content a { color: var(--accent); text-decoration: none; font-weight: 500; }
+        .info-content a:hover { text-decoration: underline; }
+        
+        .quick-actions { display: flex; gap: 15px; margin-top: 30px; flex-wrap: wrap; }
+        .action-btn { display: inline-flex; align-items: center; gap: 10px; padding: 15px 25px; border-radius: 50px; text-decoration: none; font-weight: 600; transition: all 0.3s; }
+        .action-btn.call { background: #25D366; color: var(--white); }
+        .action-btn.whatsapp { background: #128C7E; color: var(--white); }
+        .action-btn.directions { background: var(--accent); color: var(--white); }
+        .action-btn:hover { transform: translateY(-2px); box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+        
+        .contact-form h2 { font-size: 28px; color: var(--primary); margin-bottom: 30px; }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 8px; font-weight: 500; color: var(--text); }
+        .form-group input, .form-group textarea, .form-group select { width: 100%; padding: 15px; border: 2px solid #e0e0e0; border-radius: 10px; font-size: 16px; transition: border-color 0.3s; font-family: inherit; }
+        .form-group input:focus, .form-group textarea:focus, .form-group select:focus { outline: none; border-color: var(--primary); }
+        .form-group textarea { min-height: 120px; resize: vertical; }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        
+        .submit-btn { width: 100%; padding: 18px; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: var(--white); border: none; border-radius: 10px; font-size: 18px; font-weight: 600; cursor: pointer; transition: all 0.3s; }
+        .submit-btn:hover { transform: translateY(-2px); box-shadow: 0 5px 20px rgba(139, 69, 19, 0.4); }
+        
+        .success-message { display: none; background: #d4edda; color: #155724; padding: 20px; border-radius: 10px; text-align: center; margin-top: 20px; }
+        
+        .map-section { padding: 0 0 80px; }
+        .map-container { border-radius: 20px; overflow: hidden; box-shadow: var(--shadow); }
+        .map-container iframe { width: 100%; height: 450px; border: none; }
+        
+        .hours-section { padding: 60px 0; background: var(--light-bg); }
+        .hours-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; max-width: 800px; margin: 0 auto; }
+        .hours-card { background: var(--white); padding: 25px; border-radius: 15px; text-align: center; box-shadow: var(--shadow); }
+        .hours-card h3 { color: var(--primary); margin-bottom: 10px; }
+        .hours-card p { color: var(--text-light); }
+        .hours-card.highlight { background: var(--primary); color: var(--white); }
+        .hours-card.highlight h3, .hours-card.highlight p { color: var(--white); }
+        
+        footer { background: #1a1a1a; color: var(--white); padding: 40px 0; text-align: center; }
+        footer p { color: #666; }
+        
+        @media (max-width: 768px) {
+            .mobile-menu { display: flex; }
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--white); flex-direction: column; padding: 20px; }
+            .nav-links.active { display: flex; }
+            .page-header h1 { font-size: 32px; }
+            .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+            .form-row { grid-template-columns: 1fr; }
+            .quick-actions { flex-direction: column; }
+            .action-btn { justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Jay Ambe <span>Dresses</span></a>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contacts.html" class="active">Contact</a></li>
+                </ul>
+                <div class="mobile-menu" id="mobileMenu"><span></span><span></span><span></span></div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you. Visit us or get in touch!</p>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Get In Touch</h2>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <div class="info-content">
+                            <h3>Visit Our Store</h3>
+                            <p>MG Road, Near Clock Tower<br>Junagadh, Gujarat - 362001</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">📞</div>
+                        <div class="info-content">
+                            <h3>Call Us</h3>
+                            <p><a href="tel:+919601680910">+91-96016 80910</a></p>
+                            <p><a href="tel:+912852222333">0285-222-2333</a> (Landline)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">📧</div>
+                        <div class="info-content">
+                            <h3>Email Us</h3>
+                            <p><a href="mailto:info@jayambedresses.com">info@jayambedresses.com</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">⏰</div>
+                        <div class="info-content">
+                            <h3>Store Hours</h3>
+                            <p>Monday - Saturday: 10:00 AM - 9:00 PM<br>Sunday: Closed</p>
+                        </div>
+                    </div>
+                    
+                    <div class="quick-actions">
+                        <a href="tel:+919601680910" class="action-btn call">📞 Call Now</a>
+                        <a href="https://wa.me/919601680910?text=Hi%2C%20I%27m%20interested%20in%20your%20collection" target="_blank" class="action-btn whatsapp">💬 WhatsApp</a>
+                        <a href="https://maps.google.com/?q=Jay+Ambe+Dresses+Junagadh" target="_blank" class="action-btn directions">🗺️ Directions</a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h2>Send Us a Message</h2>
+                    <form id="contactForm" onsubmit="handleSubmit(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name *</label>
+                                <input type="text" id="name" name="name" required placeholder="Enter your name">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="Your mobile number">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="Your email (optional)">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="interest">I'm Interested In</label>
+                            <select id="interest" name="interest">
+                                <option value="">Select a category</option>
+                                <option value="sarees">Sarees</option>
+                                <option value="suits">Salwar Suits</option>
+                                <option value="menswear">Men's Wear</option>
+                                <option value="kidswear">Kids Wear</option>
+                                <option value="bridal">Bridal Collection</option>
+                                <option value="festive">Festive Wear</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" required placeholder="How can we help you?"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Send Message →</button>
+                    </form>
+                    
+                    <div class="success-message" id="successMessage">
+                        ✅ Thank you for your message! We'll get back to you within 24 hours.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-section">
+        <div class="container">
+                <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3719.8234567890123!2d70.4579012!3d21.5222314!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDMxJzIwLjAiTiA3MMKwMjcnMjguNCJF!5e0!3m2!1sen!2sin!4v1234567890"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Jay Ambe Dresses Location - MG Road, Junagadh">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <section class="hours-section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 40px;">
+                <h2 style="font-size: 32px; color: var(--primary);">Store Hours</h2>
+            </div>
+            <div class="hours-grid">
+                <div class="hours-card">
+                    <h3>Monday - Friday</h3>
+                    <p>10:00 AM - 9:00 PM</p>
+                </div>
+                <div class="hours-card highlight">
+                    <h3>Saturday</h3>
+                    <p>10:00 AM - 9:00 PM</p>
+                </div>
+                <div class="hours-card">
+                    <h3>Sunday</h3>
+                    <p>Closed</p>
+                </div>
+                <div class="hours-card">
+                    <h3>Festivals</h3>
+                    <p>Extended Hours</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2024 Jay Ambe Dresses, Junagadh. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobileMenu').addEventListener('click', function() {
+            document.getElementById('navLinks').classList.toggle('active');
+        });
+        
+        function handleSubmit(event) {
+            event.preventDefault();
+            
+            // In production, this would send data to a server
+            // For demo, we show success message
+            document.getElementById('contactForm').style.display = 'none';
+            document.getElementById('successMessage').style.display = 'block';
+            
+            // Reset form after 5 seconds
+            setTimeout(() => {
+                document.getElementById('contactForm').reset();
+                document.getElementById('contactForm').style.display = 'block';
+                document.getElementById('successMessage').style.display = 'none';
+            }, 5000);
+        }
+    </script>
+</body>
+</html>

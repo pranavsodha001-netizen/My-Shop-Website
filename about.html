@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about Jay Ambe Dresses - Junagadh's trusted family clothing store since 2005. Our story, values, and commitment to quality.">
+    <title>About Us | Jay Ambe Dresses | Cloth Store in Junagadh</title>
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary: #8B4513; --primary-dark: #6B3410; --secondary: #D4A574;
+            --accent: #C41E3A; --text: #333; --text-light: #666;
+            --white: #fff; --light-bg: #FDF8F3; --shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: var(--text); }
+        
+        header { background: var(--white); box-shadow: var(--shadow); position: fixed; width: 100%; top: 0; z-index: 1000; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; }
+        .logo { font-size: 24px; font-weight: 700; color: var(--primary); text-decoration: none; }
+        .logo span { color: var(--accent); }
+        .nav-links { display: flex; list-style: none; gap: 30px; }
+        .nav-links a { text-decoration: none; color: var(--text); font-weight: 500; transition: color 0.3s; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        .mobile-menu { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 10px; }
+        .mobile-menu span { width: 25px; height: 3px; background: var(--primary); }
+        
+        .page-header { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: var(--white); padding: 150px 0 80px; text-align: center; }
+        .page-header h1 { font-size: 42px; margin-bottom: 15px; }
+        .page-header p { font-size: 18px; opacity: 0.9; }
+        
+        .about-content { padding: 80px 0; }
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+        .about-image { border-radius: 15px; overflow: hidden; box-shadow: var(--shadow); }
+        .about-image img { width: 100%; height: auto; display: block; }
+        .about-text h2 { font-size: 32px; color: var(--primary); margin-bottom: 20px; }
+        .about-text p { color: var(--text-light); margin-bottom: 20px; }
+        
+        .values { padding: 80px 0; background: var(--light-bg); }
+        .section-title { text-align: center; margin-bottom: 50px; }
+        .section-title h2 { font-size: 36px; color: var(--primary); margin-bottom: 10px; }
+        .values-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+        .value-card { background: var(--white); padding: 40px 30px; border-radius: 15px; text-align: center; box-shadow: var(--shadow); }
+        .value-icon { font-size: 48px; margin-bottom: 20px; }
+        .value-card h3 { color: var(--primary); margin-bottom: 15px; }
+        .value-card p { color: var(--text-light); }
+        
+        .milestones { padding: 80px 0; }
+        .timeline { max-width: 800px; margin: 0 auto; position: relative; }
+        .timeline::before { content: ''; position: absolute; left: 50%; width: 3px; height: 100%; background: var(--secondary); transform: translateX(-50%); }
+        .milestone { display: flex; margin-bottom: 40px; }
+        .milestone:nth-child(odd) { flex-direction: row-reverse; }
+        .milestone-content { width: 45%; padding: 25px; background: var(--white); border-radius: 15px; box-shadow: var(--shadow); }
+        .milestone-year { font-size: 24px; font-weight: 700; color: var(--accent); margin-bottom: 10px; }
+        .milestone-content h3 { color: var(--primary); margin-bottom: 10px; }
+        .milestone-content p { color: var(--text-light); font-size: 14px; }
+        
+        .team { padding: 80px 0; background: var(--light-bg); }
+        .team-message { max-width: 800px; margin: 0 auto; text-align: center; }
+        .team-message blockquote { font-size: 22px; font-style: italic; color: var(--text-light); line-height: 1.8; margin-bottom: 30px; }
+        .team-message cite { color: var(--primary); font-weight: 600; }
+        
+        footer { background: #1a1a1a; color: var(--white); padding: 40px 0; text-align: center; }
+        footer p { color: #666; }
+        footer a { color: var(--secondary); text-decoration: none; }
+        
+        @media (max-width: 768px) {
+            .mobile-menu { display: flex; }
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--white); flex-direction: column; padding: 20px; }
+            .nav-links.active { display: flex; }
+            .about-grid { grid-template-columns: 1fr; gap: 30px; }
+            .timeline::before { left: 20px; }
+            .milestone { flex-direction: column !important; padding-left: 50px; }
+            .milestone-content { width: 100%; }
+            .page-header h1 { font-size: 32px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Jay Ambe <span>Dresses</span></a>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contacts.html">Contact</a></li>
+                </ul>
+                <div class="mobile-menu" id="mobileMenu"><span></span><span></span><span></span></div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>About Us</h1>
+            <p>Our story, values, and commitment to serving Junagadh</p>
+        </div>
+    </section>
+
+    <section class="about-content">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="[images.unsplash.com](https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&h=400&fit=crop)" alt="Jay Ambe Dresses Store Interior" loading="lazy">
+                </div>
+                <div class="about-text">
+                    <h2>Our Story</h2>
+                    <p>Founded in 2005, Jay Ambe Dresses began as a small family shop with a simple vision: to bring quality, affordable clothing to the families of Junagadh. What started with a modest collection has grown into one of the most trusted cloth stores in the region.</p>
+                    <p>For nearly two decades, we've been serving generations of customers, from grandparents shopping for festival wear to young couples choosing their wedding attire. Our success comes from one simple principle – treating every customer like family.</p>
+                    <p>Located in the heart of Junagadh on MG Road, our store has become a landmark destination for anyone seeking quality traditional and modern clothing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="values">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Values</h2>
+            </div>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">✨</div>
+                    <h3>Quality First</h3>
+                    <p>We personally select every fabric and product, ensuring only the best reaches our customers.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🤝</div>
+                    <h3>Trust & Honesty</h3>
+                    <p>Transparent pricing and honest advice have earned us loyal customers for generations.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">👨‍👩‍👧‍👦</div>
+                    <h3>Family Values</h3>
+                    <p>We're a family business serving families. Your satisfaction is our reputation.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🎯</div>
+                    <h3>Customer Focus</h3>
+                    <p>Every customer gets personal attention to find exactly what they're looking for.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="milestones">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Journey</h2>
+            </div>
+            <div class="timeline">
+                <div class="milestone">
+                    <div class="milestone-content">
+                        <div class="milestone-year">2005</div>
+                        <h3>The Beginning</h3>
+                        <p>Started as a small shop with focus on traditional Gujarati wear.</p>
+                    </div>
+                </div>
+                <div class="milestone">
+                    <div class="milestone-content">
+                        <div class="milestone-year">2010</div>
+                        <h3>Expansion</h3>
+                        <p>Moved to larger premises on MG Road, added men's and kids' sections.</p>
+                    </div>
+                </div>
+                <div class="milestone">
+                    <div class="milestone-content">
+                        <div class="milestone-year">2015</div>
+                        <h3>Bridal Collection Launch</h3>
+                        <p>Introduced premium bridal wear, becoming a wedding destination.</p>
+                    </div>
+                </div>
+                <div class="milestone">
+                    <div class="milestone-content">
+                        <div class="milestone-year">2024</div>
+                        <h3>Going Digital</h3>
+                        <p>Launching our online presence to serve customers better.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="team">
+        <div class="container">
+            <div class="team-message">
+                <blockquote>"Every customer who walks through our doors becomes part of our extended family. We don't just sell clothes; we help create memories for life's most special moments."</blockquote>
+                <cite>— The Family at Jay Ambe Dresses</cite>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2024 Jay Ambe Dresses, Junagadh. All Rights Reserved. | <a href="contacts.html">Contact Us</a></p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobileMenu').addEventListener('click', function() {
+            document.getElementById('navLinks').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse our gallery of beautiful clothing collections, store ambiance, and happy customers at Jay Ambe Dresses, Junagadh.">
+    <title>Gallery | Jay Ambe Dresses | Store Photos Junagadh</title>
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary: #8B4513; --primary-dark: #6B3410; --secondary: #D4A574;
+            --accent: #C41E3A; --text: #333; --text-light: #666;
+            --white: #fff; --light-bg: #FDF8F3; --shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: var(--text); }
+        
+        header { background: var(--white); box-shadow: var(--shadow); position: fixed; width: 100%; top: 0; z-index: 1000; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; }
+        .logo { font-size: 24px; font-weight: 700; color: var(--primary); text-decoration: none; }
+        .logo span { color: var(--accent); }
+        .nav-links { display: flex; list-style: none; gap: 30px; }
+        .nav-links a { text-decoration: none; color: var(--text); font-weight: 500; transition: color 0.3s; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        .mobile-menu { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 10px; }
+        .mobile-menu span { width: 25px; height: 3px; background: var(--primary); }
+        
+        .page-header { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: var(--white); padding: 150px 0 80px; text-align: center; }
+        .page-header h1 { font-size: 42px; margin-bottom: 15px; }
+        
+        .gallery-section { padding: 60px 0; }
+        .gallery-section:nth-child(even) { background: var(--light-bg); }
+        .section-title { text-align: center; margin-bottom: 40px; }
+        .section-title h2 { font-size: 32px; color: var(--primary); margin-bottom: 10px; }
+        .section-title p { color: var(--text-light); }
+        
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .gallery-item { position: relative; height: 300px; border-radius: 15px; overflow: hidden; cursor: pointer; box-shadow: var(--shadow); }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
+        .gallery-item:hover img { transform: scale(1.1); }
+        .gallery-overlay { position: absolute; inset: 0; background: linear-gradient(transparent 50%, rgba(0,0,0,0.7)); opacity: 0; transition: opacity 0.3s; display: flex; align-items: flex-end; padding: 20px; }
+        .gallery-item:hover .gallery-overlay { opacity: 1; }
+        .gallery-overlay span { color: var(--white); font-weight: 500; }
+        
+        .gallery-masonry { columns: 3; column-gap: 20px; }
+        .masonry-item { break-inside: avoid; margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow); }
+        .masonry-item img { width: 100%; display: block; }
+        
+        /* Lightbox */
+        .lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.95); z-index: 2000; align-items: center; justify-content: center; }
+        .lightbox.active { display: flex; }
+        .lightbox img { max-width: 90%; max-height: 90%; border-radius: 10px; }
+        .lightbox-close { position: absolute; top: 20px; right: 30px; font-size: 40px; color: var(--white); cursor: pointer; }
+        
+        .cta { background: linear-gradient(135deg, var(--accent), #8B0000); color: var(--white); padding: 60px 0; text-align: center; }
+        .cta h2 { font-size: 32px; margin-bottom: 15px; }
+        .cta p { margin-bottom: 25px; }
+        .btn { display: inline-block; padding: 15px 35px; background: var(--white); color: var(--accent); border-radius: 50px; text-decoration: none; font-weight: 600; }
+        
+        footer { background: #1a1a1a; color: var(--white); padding: 40px 0; text-align: center; }
+        footer p { color: #666; }
+        footer a { color: var(--secondary); text-decoration: none; }
+        
+        @media (max-width: 768px) {
+            .mobile-menu { display: flex; }
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--white); flex-direction: column; padding: 20px; }
+            .nav-links.active { display: flex; }
+            .page-header h1 { font-size: 32px; }
+            .gallery-masonry { columns: 2; }
+        }
+        
+        @media (max-width: 480px) {
+            .gallery-masonry { columns: 1; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Jay Ambe <span>Dresses</span></a>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="contacts.html">Contact</a></li>
+                </ul>
+                <div class="mobile-menu" id="mobileMenu"><span></span><span></span><span></span></div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Gallery</h1>
+            <p>A glimpse into our collections and store</p>
+        </div>
+    </section>
+
+    <section class="gallery-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Store Ambiance</h2>
+                <p>Experience our welcoming store atmosphere</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="[images.unsplash.com](https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=400&h=300&fit=crop)" alt="Store Interior View" loading="lazy">
+                    <div class="gallery-overlay"><span>Store Interior</span></div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="[images.unsplash.com](https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?w=400&h=300&fit=crop)" alt="Clothing Display" loading="lazy">
+                    <div class="gallery-overlay"><span>Product Display</span></div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="[images.unsplash.com](https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop)" alt="Saree Collection Display" loading="lazy">
+                    <div class="gallery-overlay"><span>Saree Section</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Collections</h2>
+                <p>Our most loved products</p>
+            </div>
+            <div class="gallery-masonry">
+                <div class="masonry-item" onclick="openLightbox(this)">
+                    <img src="[images.unsplash.com](https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=400&h=500&fit=crop)" alt="Designer Sarees" loading="lazy">
+                </div>
+                <div class="masonry-item" onclick="openLightbox(this)">
+                    <img src="[images.unsplash.com](https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=350&fit=crop)" alt="Men's Kurtas" loading="lazy">
+                </div>
+                <div class="masonry-item" onclick="openLightbox(this)">
+                    <img src="[images.unsplash.com](https://images.unsplash.com/photo-1519741497674-611481863552?w=400&h=450&fit=crop)" alt="Bridal Wear" loading="lazy">
+                </div>
+                <div class="masonry-item" onclick="openLightbox(this)">
+                    <img src="[images.unsplash.com](https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=400&h=400&fit=crop)" alt="Festive Collection" loading="lazy">
+                </div>
+                <div class="masonry-item" onclick="openLightbox(this)">
+                    <img src="[images.unsplash.com](https://images.unsplash.com/photo-1518622358385-8ea7d0794bf6?w=400&h=350&fit=crop)" alt="Lehengas" loading="lazy">
+                </div>
+                <div class="masonry-item" onclick="openLightbox(this)">
+                    <img src="[images.unsplash.com](https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?w=400&h=400&fit=crop)" alt="Kids Collection" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Happy Customers</h2>
+                <p>Moments we're proud of</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="[images.unsplash.com](https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=300&fit=crop)" alt="Customer Shopping" loading="lazy">
+                    <div class="gallery-overlay"><span>Shopping Experience</span></div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="[images.unsplash.com](https://images.unsplash.com/photo-1600091166971-7f9faad6c1e2?w=400&h=300&fit=crop)" alt="Wedding Shopping" loading="lazy">
+                    <div class="gallery-overlay"><span>Bridal Shopping</span></div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="[images.unsplash.com](https://images.unsplash.com/photo-1558171813-4c088753af8f?w=400&h=300&fit=crop)" alt="Festival Shopping" loading="lazy">
+                    <div class="gallery-overlay"><span>Festival Season</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <h2>Want to See More?</h2>
+            <p>Visit our store to explore our complete collection</p>
+            <a href="contacts.html" class="btn">Get Directions</a>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <img src="" alt="Gallery Image" id="lightboxImg">
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>© 2024 Jay Ambe Dresses, Junagadh. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobileMenu').addEventListener('click', function() {
+            document.getElementById('navLinks').classList.toggle('active');
+        });
+        
+        function openLightbox(element) {
+            const img = element.querySelector('img');
+            document.getElementById('lightboxImg').src = img.src.replace('w=400', 'w=1200');
+            document.getElementById('lightbox').classList.add('active');
+        }
+        
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+        }
+        
+        document.getElementById('lightbox').addEventListener('click', function(e) {
+            if (e.target === this) closeLightbox();
+        });
+        
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') closeLightbox();
+        });
+    </script>
+</body>
+</html>
